@@ -38,7 +38,7 @@ import Trainees from "./components/Trainees";
 import Login from "./components/Login";
 import credList from "./assets/Users/Credentials.json";
 import UndergradStudentsProject from "./components/UndergradStudentsProject";
-import UndergradStudentsProject from "./components/StudentUndergradProject";
+import StudentUndergradProject from "./components/StudentUndergradProject";
 
 const professorsData = [
   {
