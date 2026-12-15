@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.css": "/research-website/static/css/main.73d8578c.css",
-    "main.js": "/research-website/static/js/main.edb9d8e1.js",
-    "static/js/453.f68eb1b0.chunk.js": "/research-website/static/js/453.f68eb1b0.chunk.js",
+    "main.css": "/research-website/static/css/main.a09d7f4f.css",
+    "main.js": "/research-website/static/js/main.b40fa84d.js",
+    "static/js/453.69b1ab4e.chunk.js": "/research-website/static/js/453.69b1ab4e.chunk.js",
     "static/media/xiaoyin.png": "/research-website/static/media/xiaoyin.ab3d29fe525148fea073.png",
     "static/media/bg1.jpg": "/research-website/static/media/bg1.7aa91e04e9167d9ddb1f.jpg",
     "static/media/IMG_4587.jpg": "/research-website/static/media/IMG_4587.15f2438ba941535c1144.jpg",
@@ -59,12 +59,12 @@
     "static/media/PIImage3.png": "/research-website/static/media/PIImage3.c735e5bf767e1d75c78f.png",
     "static/media/Bg1.png": "/research-website/static/media/Bg1.f68721a8054b9044ac81.png",
     "index.html": "/research-website/index.html",
-    "main.73d8578c.css.map": "/research-website/static/css/main.73d8578c.css.map",
-    "main.edb9d8e1.js.map": "/research-website/static/js/main.edb9d8e1.js.map",
-    "453.f68eb1b0.chunk.js.map": "/research-website/static/js/453.f68eb1b0.chunk.js.map"
+    "main.a09d7f4f.css.map": "/research-website/static/css/main.a09d7f4f.css.map",
+    "main.b40fa84d.js.map": "/research-website/static/js/main.b40fa84d.js.map",
+    "453.69b1ab4e.chunk.js.map": "/research-website/static/js/453.69b1ab4e.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.73d8578c.css",
-    "static/js/main.edb9d8e1.js"
+    "static/css/main.a09d7f4f.css",
+    "static/js/main.b40fa84d.js"
   ]
 }
