@@ -68,7 +68,7 @@ const Sidebar = ({ isOpen, toggleSidebar, handleLogout }) => {
               className={isActive("/undergrad-projects") ? "active" : ""}
             >
               <GroupsIcon className="icon" />
-              {isOpen && <span>Undergraduate Projects 2026 Spring</span>}
+              {isOpen && <span>Undergraduate Projects Spring 2026</span>}
             </Link>
           </li>
           <li>
