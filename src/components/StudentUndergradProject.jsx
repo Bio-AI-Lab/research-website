@@ -65,5 +65,4 @@ export default function UndergradStudentsProject() {
       </section>
     </main>
   );
-};
-export default StudentUndergradProject;
+}
